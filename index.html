@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Learning - LMS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="logo">Core Learning</div>
+        <nav class="user-profile">
+            <button id="user-profile-btn" class="profile-btn" aria-expanded="false">User Profile</button>
+            <div id="user-profile-dropdown" class="dropdown hidden" aria-hidden="true">
+                <p><strong>Name:</strong> John Doe</p>
+                <p><strong>Email:</strong> john.doe@example.com</p>
+                <button id="logout-btn" class="btn" aria-label="Log out">Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="main-content">
+        <!-- Course Enrollment Section -->
+        <section id="course-enrollment" class="card">
+            <h2>Available Courses</h2>
+            <div class="courses-list">
+                <div class="course-item">
+                    <h3>Course 1: Advanced JavaScript</h3>
+                    <p>Learn advanced JavaScript concepts and patterns.</p>
+                    <button class="enroll-btn" data-course-id="1">Enroll</button>
+                </div>
+                <div class="course-item">
+                    <h3>Course 2: Web Accessibility</h3>
+                    <p>Understand accessibility standards and best practices.</p>
+                    <button class="enroll-btn" data-course-id="2">Enroll</button>
+                </div>
+                <div class="course-item">
+                    <h3>Course 3: Data Visualization</h3>
+                    <p>Master data visualization using D3.js and other tools.</p>
+                    <button class="enroll-btn" data-course-id="3">Enroll</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enrolled Courses Section -->
+        <section id="enrolled-courses" class="card hidden">
+            <h2>Enrolled Courses</h2>
+            <div id="enrolled-courses-list" class="enrolled-list"></div>
+        </section>
+
+        <!-- Progress Tracking Section -->
+        <section id="progress-tracking" class="card">
+            <h2>Your Progress</h2>
+            <canvas id="progress-graph" width="800" height="400" aria-label="Your progress graph"></canvas>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <p>&copy; 2023 Core Learning. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
